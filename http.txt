@@ -1,0 +1,55 @@
+HTTP (HyperText Transfer Protocol) – Detailed Overview
+
+Definition and Purpose:
+HTTP is a protocol for transferring hypertext and data over the web. It defines how clients (such as browsers, mobile apps, or other services) communicate with web servers. Every interaction between a client and a server is structured as a request-response cycle, making HTTP the backbone of web communication.
+
+HTTP Methods (Verbs):
+HTTP defines several methods that describe the action the client wants to perform:
+
+GET – Retrieve data from the server.
+
+POST – Send data to the server, usually for creating a resource.
+
+PUT – Update an existing resource.
+
+DELETE – Remove a resource.
+
+PATCH – Apply partial updates to a resource.
+
+Stateless Nature:
+HTTP is inherently stateless, meaning each request is independent and does not retain information about previous interactions. To handle user sessions or persist data across requests, technologies like cookies, sessions, and tokens (e.g., JWT) are used.
+
+Headers and Metadata:
+HTTP allows sending headers with requests and responses to provide metadata, such as:
+
+Content-Type – Type of the content (JSON, HTML, XML, etc.)
+
+Authorization – Credentials or tokens for authentication
+
+Cache-Control – Instructions for caching
+
+User-Agent – Information about the client
+
+HTTP Versions:
+
+HTTP/1.1 – Supports persistent connections but handles one request per TCP connection at a time.
+
+HTTP/2 – Introduces multiplexing, allowing multiple requests over a single connection simultaneously, reducing latency.
+
+HTTP/3 – Uses QUIC protocol over UDP for faster, more reliable, and secure connections.
+
+Security:
+While HTTP itself is not secure, combining it with TLS/SSL produces HTTPS, which encrypts the data transferred, preventing eavesdropping and man-in-the-middle attacks.
+
+Use Cases:
+HTTP is used for:
+
+Web page loading
+
+API communication between applications
+
+File downloads and uploads
+
+Streaming data
+
+IoT device communication
